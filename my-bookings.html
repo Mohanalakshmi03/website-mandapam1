@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Look up and manage your Marriage Mahal bookings by phone number, booking ID or email. View mandapam and AC room reservations, download calendar invites and cancel online.">
+  <meta name="theme-color" content="#3b0d18">
+  <title>My Bookings — Marriage Mahal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%233b0d18'/%3E%3Cpath d='M24 7C16.5 12 11 16 11 25v14h26V25c0-9-5.5-13-13-18Z' fill='none' stroke='%23e4c98f' stroke-width='2'/%3E%3Cpath d='M17 35V24l7 6 7-6v11' fill='none' stroke='%23e4c98f' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body class="page-bookings">
+  <a class="skip-link" href="#bookings-main">Skip to content</a>
+
+  <div class="announcement">
+    <div class="container">
+      <span><strong>Mandapam &amp; 5 AC rooms</strong><span class="hide-sm"> · Srivallipur, Tiruvarur</span></span>
+      <span class="dot hide-sm" aria-hidden="true"></span>
+      <a href="tel:+918870569536">Call +91 88705 69536</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Marriage Mahal — home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 4C15.5 10 8 14.5 8 25v17h32V25C40 14.5 32.5 10 24 4Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M16 36V23l8 7 8-7v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="12.5" r="1.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Marriage Mahal</span>
+          <span class="brand-sub">Mandapam &amp; AC Rooms · Tiruvarur</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="index.html#rooms">AC Rooms</a>
+        <a class="nav-link" href="index.html#mandapam">Mandapam</a>
+        <a class="nav-link" href="index.html#gallery">Gallery</a>
+        <a class="nav-link" href="index.html#contact">Contact</a>
+        <a class="nav-link active" href="my-bookings.html" aria-current="page">My bookings</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+918870569536">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span>+91 88705 69536</span>
+        </a>
+        <a class="btn btn-gold btn-sm" href="booking.html">Book now</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <a class="brand" href="index.html" aria-label="Marriage Mahal — home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 4C15.5 10 8 14.5 8 25v17h32V25C40 14.5 32.5 10 24 4Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M16 36V23l8 7 8-7v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="12.5" r="1.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text"><span class="brand-name">Marriage Mahal</span><span class="brand-sub">Mandapam &amp; AC Rooms</span></span>
+      </a>
+      <button class="mobile-menu-close" type="button" aria-label="Close menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html">Home <span class="num">01</span></a>
+      <a href="index.html#rooms">AC Rooms <span class="num">02</span></a>
+      <a href="index.html#mandapam">Mandapam <span class="num">03</span></a>
+      <a href="index.html#gallery">Gallery <span class="num">04</span></a>
+      <a href="index.html#contact">Contact <span class="num">05</span></a>
+      <a href="my-bookings.html">My bookings <span class="num">06</span></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="btn btn-gold" href="booking.html">Book your dates <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      <div class="mobile-menu-contact">
+        <span>Prefer to talk? We're here daily, 9 AM – 8 PM.</span>
+        <a href="tel:+918870569536">+91 88705 69536</a>
+        <a href="https://wa.me/918870569536" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="bookings-main">
+    <!-- Page header -->
+    <section class="booking-top">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">My bookings</span>
+        </nav>
+        <div class="booking-top-row">
+          <div>
+            <p class="eyebrow">Guest lounge</p>
+            <h1>Your bookings, <span class="accent">all in one place.</span></h1>
+            <p class="lead">Every reservation is linked to the phone number you booked with. Enter your 10-digit mobile number below to check dates, add them to your calendar, or cancel if plans change.</p>
+          </div>
+          <div class="booking-help">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <div>
+              <small>Need help with a booking?</small>
+              <a href="tel:+918870569536">+91 88705 69536</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-main-section">
+      <div class="container">
+        <div class="booking-layout" style="grid-template-columns:1fr;margin-top:-3.6rem">
+          <div class="booking-card" style="padding:clamp(1.2rem,3vw,2.2rem)">
+
+            <!-- Lookup -->
+            <div class="lookup-card">
+              <h2>Find my bookings</h2>
+              <p>Enter the <strong>phone number</strong> you booked with — or a booking ID / email address.</p>
+              <form class="lookup-form" id="lookup-form" role="search" novalidate>
+                <label class="lookup-input" for="lookup-input">
+                  <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                  <span class="sr-only">Phone number, booking ID or email</span>
+                  <input type="text" id="lookup-input" name="q" placeholder="Phone number, booking ID or email" autocomplete="tel" spellcheck="false">
+                </label>
+                <button class="btn btn-maroon" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Find bookings</button>
+                <button class="btn btn-outline" type="button" id="lookup-clear" hidden>Show all</button>
+              </form>
+              <p class="lookup-hint" id="lookup-hint">Bookings you make on this device appear here automatically.</p>
+            </div>
+
+            <!-- Results -->
+            <div class="results-head">
+              <h2 id="results-title">Your bookings</h2>
+              <span id="results-count" aria-live="polite"></span>
+            </div>
+
+            <div class="bookings-list" id="bookings-list"></div>
+
+            <!-- Empty state -->
+            <div class="empty-state" id="empty-state" hidden>
+              <div class="empty-ic"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></div>
+              <h3 id="empty-title">No bookings yet</h3>
+              <p id="empty-text">When you reserve an AC room or the mandapam, your booking will appear here — linked to your phone number so you can find it any time.</p>
+              <div class="btn-row" style="display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem">
+                <a class="btn btn-gold" href="booking.html?type=function">Book the mandapam <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                <a class="btn btn-outline" href="booking.html?type=stay">Book AC rooms</a>
+              </div>
+            </div>
+
+            <p class="my-bookings-note">This is a front-end demo: bookings are saved privately in this browser (localStorage) and are not sent to a server. Reserving online is free — a 20% advance is requested only after we call you to confirm.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Marriage Mahal — home">
+            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 4C15.5 10 8 14.5 8 25v17h32V25C40 14.5 32.5 10 24 4Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 36V23l8 7 8-7v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="12.5" r="1.5" fill="currentColor"/>
+            </svg>
+            <span class="brand-text"><span class="brand-name">Marriage Mahal</span><span class="brand-sub">Mandapam &amp; AC Rooms · Tiruvarur</span></span>
+          </a>
+          <p>A mandapam for marriages and five air-conditioned rooms for rent in Srivallipur, Tiruvarur.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#about">Our story</a></li>
+            <li><a href="index.html#rooms">AC Rooms</a></li>
+            <li><a href="index.html#mandapam">Mandapam</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+            <li><a href="index.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Plan your booking</h4>
+          <ul class="footer-links">
+            <li><a href="booking.html?type=stay">Book AC rooms</a></li>
+            <li><a href="booking.html?type=function">Book the mandapam</a></li>
+            <li><a href="my-bookings.html">My bookings</a></li>
+            <li><a href="index.html#faq">FAQs</a></li>
+            <li><button type="button" data-open-policy>Booking policy</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit us</h4>
+          <ul class="footer-contact">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Srivallipur, Tiruvarur,<br>Tamil Nadu</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+918870569536">+91 88705 69536</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Open daily · 9:00 AM – 8:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="js-year">2026</span> Marriage Mahal. All rights reserved.</span>
+        <span>Srivallipur, Tiruvarur · <button type="button" class="btn-link" style="font-size:.72rem;border-bottom:0" data-open-policy>Booking &amp; cancellation policy</button></span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/918870569536?text=Hello%20Marriage%20Mahal%2C%20I%27d%20like%20to%20know%20more%20about%20the%20mandapam%20and%20AC%20rooms." target="_blank" rel="noopener" aria-label="Chat with Marriage Mahal on WhatsApp" data-tip="Chat with us on WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+  </button>
+
+  <!-- Cancel dialog -->
+  <dialog class="mm-dialog" id="cancel-dialog" aria-labelledby="cancel-title">
+    <div class="mm-dialog-inner">
+      <button type="button" class="mm-dialog-close" data-close-cancel aria-label="Close dialog"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <span class="panel-kicker">Cancel reservation</span>
+      <h3 id="cancel-title">Cancel this booking?</h3>
+      <p id="cancel-text"></p>
+      <ul>
+        <li><strong>Your dates are released immediately</strong> and become available to other guests.</li>
+        <li><strong>No payment was taken online,</strong> so there is nothing to refund here. If you already paid an advance, call us at +91 88705 69536 to discuss refund eligibility under our cancellation policy.</li>
+        <li><strong>Changed your mind?</strong> You can always make a fresh booking, subject to availability.</li>
+      </ul>
+      <div class="mm-dialog-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-close-cancel>Keep my booking</button>
+        <button type="button" class="btn btn-danger-outline btn-sm" id="confirm-cancel">Yes, cancel booking</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/my-bookings.js" defer></script>
+</body>
+</html>
